@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <style>
+    .div1 {
+      width: 50%;
+    }
+
+    .div2 {
+      width: 50%;
+      background-color: aliceblue;
+      border-radius: 50px;
+    }
+
+    .div1 img {
+      width: 100%;
+      border-radius: 70px;
+      height: 725px;
+      object-fit: cover;
+    }
+
+    .container {
+      display: flex;
+      overflow: auto;
+    }
+
+    .div2 form {
+      background: azure;
+      border-radius: 50px;
+      height: 350px;
+      margin: 100px 90px;
+      padding: 30px;
+      width: 50%;
+    }
+
+    .div2 form label {
+      font-weight: bold;
+    }
+
+    .div2 form input {
+      margin-top: 10px;
+      padding: 10px;
+      width: 90%;
+      border: 1px solid #ccc;
+      border-radius: 35px
+    }
+
+    .div2 form h2 {
+      margin-top: 0px;
+    }
+
+    .div2 form button {
+      background-color: black;
+      color: aliceblue;
+      font-family: cursive;
+      width: 90%;
+      border: 3px solid;
+      border-radius: 20px;
+      padding: 12px;
+      margin-left: 12px;
+      margin-top: 40px;
+    }
+
+    .div2 form button:hover {
+      background-color: #0098f1;
+      font-size: 15px;
+    }
+
+    .div2 form a {
+      font-weight: bold;
+    }
+
+    .div2 form input:focus {
+      border-color: aliceblue;
+    }
+
+    a:hover {
+      color: #0098f1;
+    }
+
+    h2 {
+      color: white;
+      text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="div1">
+      <!-- ✅ Correct path -->
+      <img src="download.jpg" alt="Login Page Image">
+    </div>
+
+    <div class="div2">
+      <form action="" autocomplete="off">
+        <h2>Welcome Back....</h2>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="your-email@gmail.com">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required placeholder="Enter password"
+          title="at least 6 characters long">
+        <br><br>
+
+        <a href="#" class="link">Forget your password?</a>
+        <br><br>
+
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>
